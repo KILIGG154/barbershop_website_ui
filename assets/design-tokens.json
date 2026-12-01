@@ -1,0 +1,53 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "primitive": {
+    "color": {
+      "orange-500": { "$value": "#FF5500", "$type": "color", "$description": "Electric Signal Orange" },
+      "orange-600": { "$value": "#E04800", "$type": "color", "$description": "Signal Orange Hover/Active" },
+      "obsidian-950": { "$value": "#0A0A0A", "$type": "color", "$description": "Deep Obsidian Canvas" },
+      "obsidian-900": { "$value": "#141414", "$type": "color", "$description": "Elevated Obsidian Surface" },
+      "obsidian-800": { "$value": "#262626", "$type": "color", "$description": "Subtle 1px Structural Border" },
+      "neutral-400": { "$value": "#A3A3A3", "$type": "color", "$description": "Muted Metadata on Dark" },
+      "neutral-600": { "$value": "#525252", "$type": "color", "$description": "Muted Metadata on Light" },
+      "alabaster-100": { "$value": "#F5F5F5", "$type": "color", "$description": "Light Editorial Contrast Surface" },
+      "white": { "$value": "#FFFFFF", "$type": "color", "$description": "Pure White Ink" }
+    },
+    "fontFamily": {
+      "display": { "$value": "Oswald, sans-serif", "$type": "fontFamily" },
+      "sans": { "$value": "Plus Jakarta Sans, sans-serif", "$type": "fontFamily" },
+      "mono": { "$value": "JetBrains Mono, monospace", "$type": "fontFamily" }
+    }
+  },
+  "semantic": {
+    "surface": {
+      "canvas": { "$value": "{primitive.color.obsidian-950}", "$type": "color" },
+      "elevated": { "$value": "{primitive.color.obsidian-900}", "$type": "color" },
+      "light": { "$value": "{primitive.color.alabaster-100}", "$type": "color" }
+    },
+    "ink": {
+      "primary": { "$value": "{primitive.color.white}", "$type": "color" },
+      "muted": { "$value": "{primitive.color.neutral-400}", "$type": "color" },
+      "onLight": { "$value": "{primitive.color.obsidian-950}", "$type": "color" },
+      "mutedOnLight": { "$value": "{primitive.color.neutral-600}", "$type": "color" }
+    },
+    "accent": {
+      "primary": { "$value": "{primitive.color.orange-500}", "$type": "color" },
+      "hover": { "$value": "{primitive.color.orange-600}", "$type": "color" }
+    },
+    "border": {
+      "hairline": { "$value": "{primitive.color.obsidian-800}", "$type": "color" }
+    }
+  },
+  "component": {
+    "button": {
+      "primaryBg": { "$value": "{semantic.accent.primary}", "$type": "color" },
+      "primaryBgHover": { "$value": "{semantic.accent.hover}", "$type": "color" },
+      "primaryInk": { "$value": "{primitive.color.obsidian-950}", "$type": "color" }
+    },
+    "card": {
+      "bg": { "$value": "{semantic.surface.elevated}", "$type": "color" },
+      "border": { "$value": "{semantic.border.hairline}", "$type": "color" },
+      "borderHover": { "$value": "{semantic.accent.primary}", "$type": "color" }
+    }
+  }
+}
